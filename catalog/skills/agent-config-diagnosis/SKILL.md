@@ -56,7 +56,7 @@ The answer splits the search in two:
 - **Stale session.** Some changes load live and others need a restart. Try a new session before editing anything.
 - **Missing program.** The config arrived but the command it starts is not installed on that host, or is not on its `PATH`.
 
-If this project was set up with `oac`, run `oac doctor` to see which generated files are missing or out of date, and `oac sync` to write them again.
+If this project was set up with `oac`, run `oac doctor` to see which generated files are missing or out of date.
 
 ## 4. Prove it before you fix it
 
@@ -67,6 +67,7 @@ Run that check. If you were wrong, cross the cause off and take the next one. Re
 ## 5. Fix one thing
 
 - Change the one layer that failed, in the way its docs describe. Install the one skill or add the one server. Do not copy a whole config folder across.
+- If `oac doctor` showed missing or outdated files, `oac sync` is the fix: it writes them again from the project's manifest.
 - Back up any file you edit, and show the change before touching config outside the project.
 - Never move tokens or login files between agents or machines. Sign in again on the new one.
 - Open a new session, check that the item is now listed, then repeat the request that failed. Both must pass.
